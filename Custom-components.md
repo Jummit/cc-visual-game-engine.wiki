@@ -29,8 +29,11 @@ local template = {
 }
 ```
 **render** is called in the editor and in game and is used to draw stuff
+
 **update** is called in game and takes an event as arguments. Here you can process user input.
+
 **editor** is called in the editor (duh) when this component is selected and receives user input. Here you can write a function that makes your component configurable.
+
 **editorRender** is called in the editor and is used to draw guides or buttons or anything you want to show in the editor only.
 
 4. Create a new game and add the component to an entity!
